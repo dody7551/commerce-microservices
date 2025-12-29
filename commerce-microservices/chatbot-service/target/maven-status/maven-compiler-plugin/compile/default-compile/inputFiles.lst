@@ -1,0 +1,12 @@
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/ChatbotServiceApplication.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/client/AnalyseClient.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/client/ProduitClient.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/client/VenteClient.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/controller/ChatbotController.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/dto/ChatMessage.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/dto/ChatResponse.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/dto/DashboardDTO.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/dto/ProduitDTO.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/dto/TopProduitDTO.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/dto/VenteDTO.java
+/Users/inf/Documents/commerce/commerce-microservices/chatbot-service/src/main/java/com/commerce/chatbot/service/ChatbotService.java

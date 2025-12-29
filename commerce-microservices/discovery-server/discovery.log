@@ -1,0 +1,128 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.commerce:discovery-server >--------------------
+[INFO] Building Discovery Server 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.1:run (default-cli) > test-compile @ discovery-server >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ discovery-server ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ discovery-server ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ discovery-server ---
+[INFO] skip non existing resourceDirectory /Users/inf/Documents/commerce/commerce-microservices/discovery-server/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ discovery-server ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.4.1:run (default-cli) < test-compile @ discovery-server <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.1:run (default-cli) @ discovery-server ---
+[INFO] Attaching agents: []
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2025-12-22T15:31:55.267-08:00  INFO 8818 --- [discovery-server] [           main] c.c.d.DiscoveryServerApplication         : Starting DiscoveryServerApplication using Java 17.0.17 with PID 8818 (/Users/inf/Documents/commerce/commerce-microservices/discovery-server/target/classes started by inf in /Users/inf/Documents/commerce/commerce-microservices/discovery-server)
+2025-12-22T15:31:55.269-08:00  INFO 8818 --- [discovery-server] [           main] c.c.d.DiscoveryServerApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-12-22T15:31:55.668-08:00  INFO 8818 --- [discovery-server] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f75fbd32-9aae-3806-83b6-156b9d120ec8
+2025-12-22T15:31:55.779-08:00  INFO 8818 --- [discovery-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8761 (http)
+2025-12-22T15:31:55.784-08:00  INFO 8818 --- [discovery-server] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-22T15:31:55.784-08:00  INFO 8818 --- [discovery-server] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-12-22T15:31:55.810-08:00  INFO 8818 --- [discovery-server] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-22T15:31:55.811-08:00  INFO 8818 --- [discovery-server] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 521 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2025-12-22T15:31:56.163-08:00  INFO 8818 --- [discovery-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2025-12-22T15:31:56.163-08:00  INFO 8818 --- [discovery-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2025-12-22T15:31:56.227-08:00  INFO 8818 --- [discovery-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2025-12-22T15:31:56.227-08:00  INFO 8818 --- [discovery-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2025-12-22T15:31:56.279-08:00  INFO 8818 --- [discovery-server] [           main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-22T15:31:56.524-08:00  WARN 8818 --- [discovery-server] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-12-22T15:31:56.531-08:00  INFO 8818 --- [discovery-server] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-12-22T15:31:56.538-08:00  INFO 8818 --- [discovery-server] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-12-22T15:31:56.538-08:00  INFO 8818 --- [discovery-server] [           main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2025-12-22T15:31:56.538-08:00  INFO 8818 --- [discovery-server] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1766446316538 with initial instances count: 0
+2025-12-22T15:31:56.553-08:00  INFO 8818 --- [discovery-server] [           main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2025-12-22T15:31:56.554-08:00  WARN 8818 --- [discovery-server] [           main] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2025-12-22T15:31:56.558-08:00  INFO 8818 --- [discovery-server] [           main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2025-12-22T15:31:56.558-08:00  INFO 8818 --- [discovery-server] [           main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2025-12-22T15:31:56.562-08:00  INFO 8818 --- [discovery-server] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-22T15:31:56.580-08:00  INFO 8818 --- [discovery-server] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application DISCOVERY-SERVER with eureka with status UP
+2025-12-22T15:31:56.584-08:00  INFO 8818 --- [discovery-server] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2025-12-22T15:31:56.585-08:00  INFO 8818 --- [discovery-server] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2025-12-22T15:31:56.585-08:00  INFO 8818 --- [discovery-server] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2025-12-22T15:31:56.585-08:00  INFO 8818 --- [discovery-server] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2025-12-22T15:31:56.585-08:00  INFO 8818 --- [discovery-server] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2025-12-22T15:31:56.586-08:00  INFO 8818 --- [discovery-server] [       Thread-9] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2025-12-22T15:31:56.588-08:00  INFO 8818 --- [discovery-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8761 (http) with context path '/'
+2025-12-22T15:31:56.589-08:00  INFO 8818 --- [discovery-server] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2025-12-22T15:31:56.601-08:00  INFO 8818 --- [discovery-server] [           main] c.c.d.DiscoveryServerApplication         : Started DiscoveryServerApplication in 1.509 seconds (process running for 1.721)
+2025-12-22T15:32:04.879-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-22T15:32:04.879-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-22T15:32:04.881-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-22T15:32:04.922-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-1] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: API-GATEWAY - 172.20.10.3:api-gateway:8080
+2025-12-22T15:32:04.923-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-1] c.n.eureka.resources.InstanceResource    : Not Found (Renew): API-GATEWAY - 172.20.10.3:api-gateway:8080
+2025-12-22T15:32:05.036-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/172.20.10.3:api-gateway:8080 with status UP (replication=false)
+2025-12-22T15:32:05.601-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: ANALYSE-SERVICE - ANALYSE-SERVICE:8083
+2025-12-22T15:32:05.601-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-6] c.n.eureka.resources.InstanceResource    : Not Found (Renew): ANALYSE-SERVICE - ANALYSE-SERVICE:8083
+2025-12-22T15:32:05.611-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ANALYSE-SERVICE/ANALYSE-SERVICE:8083 with status UP (replication=false)
+2025-12-22T15:32:06.706-08:00  INFO 8818 --- [discovery-server] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance AUTH-SERVICE/AUTH-SERVICE:9898 with status UP (replication=false)
+2025-12-22T15:32:07.891-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance VENTE-SERVICE/VENTE-SERVICE:8082 with status UP (replication=false)
+2025-12-22T15:32:07.906-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: CHATBOT-SERVICE - CHATBOT-SERVICE:8084
+2025-12-22T15:32:07.906-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-4] c.n.eureka.resources.InstanceResource    : Not Found (Renew): CHATBOT-SERVICE - CHATBOT-SERVICE:8084
+2025-12-22T15:32:07.917-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CHATBOT-SERVICE/CHATBOT-SERVICE:8084 with status UP (replication=false)
+2025-12-22T15:32:11.550-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: PRODUIT-SERVICE - PRODUIT-SERVICE:8081
+2025-12-22T15:32:11.551-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-8] c.n.eureka.resources.InstanceResource    : Not Found (Renew): PRODUIT-SERVICE - PRODUIT-SERVICE:8081
+2025-12-22T15:32:11.568-08:00  INFO 8818 --- [discovery-server] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance PRODUIT-SERVICE/PRODUIT-SERVICE:8081 with status UP (replication=false)
+2025-12-22T15:32:18.275-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/172.20.10.3:api-gateway:8080 with status UP (replication=false)
+2025-12-22T15:32:20.449-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-5] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/172.20.10.3:api-gateway:8080 with status DOWN (replication=false)
+2025-12-22T15:32:20.462-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ANALYSE-SERVICE/ANALYSE-SERVICE:8083 with status DOWN (replication=false)
+2025-12-22T15:32:20.466-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ANALYSE-SERVICE/ANALYSE-SERVICE:8083 with status DOWN (replication=false)
+2025-12-22T15:32:20.470-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance ANALYSE-SERVICE/ANALYSE-SERVICE:8083 (replication=false)
+2025-12-22T15:32:20.491-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Registered instance PRODUIT-SERVICE/PRODUIT-SERVICE:8081 with status DOWN (replication=false)
+2025-12-22T15:32:20.495-08:00  INFO 8818 --- [discovery-server] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance PRODUIT-SERVICE/PRODUIT-SERVICE:8081 with status DOWN (replication=false)
+2025-12-22T15:32:20.498-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance PRODUIT-SERVICE/PRODUIT-SERVICE:8081 (replication=false)
+2025-12-22T15:32:21.197-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CHATBOT-SERVICE/CHATBOT-SERVICE:8084 with status DOWN (replication=false)
+2025-12-22T15:32:21.199-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CHATBOT-SERVICE/CHATBOT-SERVICE:8084 with status DOWN (replication=false)
+2025-12-22T15:32:21.201-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance CHATBOT-SERVICE/CHATBOT-SERVICE:8084 (replication=false)
+2025-12-22T15:32:23.458-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance API-GATEWAY/172.20.10.3:api-gateway:8080 (replication=false)
+2025-12-22T15:32:35.046-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: API-GATEWAY - 172.20.10.3:api-gateway:8080
+2025-12-22T15:32:35.046-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-6] c.n.eureka.resources.InstanceResource    : Not Found (Renew): API-GATEWAY - 172.20.10.3:api-gateway:8080
+2025-12-22T15:32:35.058-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/172.20.10.3:api-gateway:8080 with status UP (replication=false)
+2025-12-22T15:32:35.625-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: ANALYSE-SERVICE - ANALYSE-SERVICE:8083
+2025-12-22T15:32:35.625-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-8] c.n.eureka.resources.InstanceResource    : Not Found (Renew): ANALYSE-SERVICE - ANALYSE-SERVICE:8083
+2025-12-22T15:32:35.634-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-1] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ANALYSE-SERVICE/ANALYSE-SERVICE:8083 with status UP (replication=false)
+2025-12-22T15:32:37.924-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: CHATBOT-SERVICE - CHATBOT-SERVICE:8084
+2025-12-22T15:32:37.924-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-6] c.n.eureka.resources.InstanceResource    : Not Found (Renew): CHATBOT-SERVICE - CHATBOT-SERVICE:8084
+2025-12-22T15:32:37.932-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CHATBOT-SERVICE/CHATBOT-SERVICE:8084 with status UP (replication=false)
+2025-12-22T15:32:41.575-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: PRODUIT-SERVICE - PRODUIT-SERVICE:8081
+2025-12-22T15:32:41.576-08:00  WARN 8818 --- [discovery-server] [nio-8761-exec-8] c.n.eureka.resources.InstanceResource    : Not Found (Renew): PRODUIT-SERVICE - PRODUIT-SERVICE:8081
+2025-12-22T15:32:41.584-08:00  INFO 8818 --- [discovery-server] [nio-8761-exec-1] c.n.e.registry.AbstractInstanceRegistry  : Registered instance PRODUIT-SERVICE/PRODUIT-SERVICE:8081 with status UP (replication=false)
+2025-12-22T15:32:56.590-08:00  INFO 8818 --- [discovery-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2025-12-22T15:33:56.595-08:00  INFO 8818 --- [discovery-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 4ms
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:44 min
+[INFO] Finished at: 2025-12-22T15:34:38-08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.4.1:run (default-cli) on project discovery-server: Process terminated with exit code: 137 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

@@ -1,0 +1,6 @@
+com/commerce/vente/repository/VenteRepository.class
+com/commerce/vente/controller/VenteController.class
+com/commerce/vente/client/ProduitClient.class
+com/commerce/vente/model/Vente.class
+com/commerce/vente/service/VenteService.class
+com/commerce/vente/VenteServiceApplication.class

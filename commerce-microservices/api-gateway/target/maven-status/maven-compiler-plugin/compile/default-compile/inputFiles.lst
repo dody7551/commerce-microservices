@@ -1,0 +1,4 @@
+/Users/inf/Documents/commerce/commerce-microservices/api-gateway/src/main/java/com/commerce/gateway/ApiGatewayApplication.java
+/Users/inf/Documents/commerce/commerce-microservices/api-gateway/src/main/java/com/commerce/gateway/filter/AuthenticationGatewayFilterFactory.java
+/Users/inf/Documents/commerce/commerce-microservices/api-gateway/src/main/java/com/commerce/gateway/filter/RouteValidator.java
+/Users/inf/Documents/commerce/commerce-microservices/api-gateway/src/main/java/com/commerce/gateway/util/JwtUtil.java

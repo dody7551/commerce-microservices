@@ -1,0 +1,135 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.commerce:api-gateway >----------------------
+[INFO] Building API Gateway 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.1:run (default-cli) > test-compile @ api-gateway >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ api-gateway ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ api-gateway ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ api-gateway ---
+[INFO] skip non existing resourceDirectory /Users/inf/Documents/commerce/commerce-microservices/api-gateway/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ api-gateway ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.4.1:run (default-cli) < test-compile @ api-gateway <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.1:run (default-cli) @ api-gateway ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2025-12-22T15:32:16.261-08:00  INFO 10623 --- [api-gateway] [           main] c.c.gateway.ApiGatewayApplication        : Starting ApiGatewayApplication using Java 17.0.17 with PID 10623 (/Users/inf/Documents/commerce/commerce-microservices/api-gateway/target/classes started by inf in /Users/inf/Documents/commerce/commerce-microservices/api-gateway)
+2025-12-22T15:32:16.263-08:00  INFO 10623 --- [api-gateway] [           main] c.c.gateway.ApiGatewayApplication        : No active profile set, falling back to 1 default profile: "default"
+2025-12-22T15:32:16.980-08:00  INFO 10623 --- [api-gateway] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4ccb106c-e2bc-3cb8-8760-6533dd170777
+2025-12-22T15:32:17.428-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.gateway.config.GatewayProperties   : Routes supplied from Gateway Properties: [RouteDefinition{id='auth-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/auth/**}}], filters=[FilterDefinition{name='RewritePath', args={_genkey_0=/auth/(?<segment>.*), _genkey_1=/auth/${segment}}}], uri=lb://AUTH-SERVICE, order=0, metadata={}, enabled=true}, RouteDefinition{id='produit-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/produits/**}}], filters=[FilterDefinition{name='Authentication', args={}}, FilterDefinition{name='RewritePath', args={_genkey_0=/api/produits/(?<segment>.*), _genkey_1=/api/produits/${segment}}}], uri=lb://PRODUIT-SERVICE, order=0, metadata={}, enabled=true}, RouteDefinition{id='vente-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/ventes/**}}], filters=[FilterDefinition{name='Authentication', args={}}, FilterDefinition{name='RewritePath', args={_genkey_0=/api/ventes/(?<segment>.*), _genkey_1=/api/ventes/${segment}}}], uri=lb://VENTE-SERVICE, order=0, metadata={}, enabled=true}, RouteDefinition{id='analyse-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/analyses/**}}], filters=[FilterDefinition{name='Authentication', args={}}, FilterDefinition{name='RewritePath', args={_genkey_0=/api/analyses/(?<segment>.*), _genkey_1=/api/analyses/${segment}}}], uri=lb://ANALYSE-SERVICE, order=0, metadata={}, enabled=true}, RouteDefinition{id='chatbot-service', predicates=[PredicateDefinition{name='Path', args={_genkey_0=/api/chatbot/**}}], filters=[FilterDefinition{name='Authentication', args={}}, FilterDefinition{name='RewritePath', args={_genkey_0=/api/chatbot/(?<segment>.*), _genkey_1=/api/chatbot/${segment}}}], uri=lb://CHATBOT-SERVICE, order=0, metadata={}, enabled=true}]
+2025-12-22T15:32:17.520-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2025-12-22T15:32:17.520-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2025-12-22T15:32:17.520-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2025-12-22T15:32:17.520-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2025-12-22T15:32:17.520-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2025-12-22T15:32:17.521-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-12-22T15:32:17.675-08:00  INFO 10623 --- [api-gateway] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoints beneath base path '/actuator'
+2025-12-22T15:32:17.849-08:00  INFO 10623 --- [api-gateway] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-12-22T15:32:17.874-08:00  WARN 10623 --- [api-gateway] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-12-22T15:32:17.949-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-12-22T15:32:17.966-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-12-22T15:32:17.969-08:00  INFO 10623 --- [api-gateway] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-12-22T15:32:17.973-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-12-22T15:32:17.973-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-12-22T15:32:17.973-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-12-22T15:32:17.973-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-12-22T15:32:17.973-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-12-22T15:32:17.973-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-12-22T15:32:17.973-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-12-22T15:32:18.225-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-12-22T15:32:18.226-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-12-22T15:32:18.227-08:00  INFO 10623 --- [api-gateway] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-12-22T15:32:18.228-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1766446338228 with initial instances count: 0
+2025-12-22T15:32:18.230-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2025-12-22T15:32:18.230-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1766446338230, current=UP, previous=STARTING]
+2025-12-22T15:32:18.231-08:00  INFO 10623 --- [api-gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/172.20.10.3:api-gateway:8080: registering service...
+2025-12-22T15:32:18.261-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition auth-service applying {_genkey_0=/auth/**} to Path
+2025-12-22T15:32:18.270-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition auth-service applying filter {_genkey_0=/auth/(?<segment>.*), _genkey_1=/auth/${segment}} to RewritePath
+2025-12-22T15:32:18.276-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: auth-service
+2025-12-22T15:32:18.276-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition produit-service applying {_genkey_0=/api/produits/**} to Path
+2025-12-22T15:32:18.277-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition produit-service applying filter {} to Authentication
+2025-12-22T15:32:18.278-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition produit-service applying filter {_genkey_0=/api/produits/(?<segment>.*), _genkey_1=/api/produits/${segment}} to RewritePath
+2025-12-22T15:32:18.278-08:00  INFO 10623 --- [api-gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/172.20.10.3:api-gateway:8080 - registration status: 204
+2025-12-22T15:32:18.279-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: produit-service
+2025-12-22T15:32:18.279-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition vente-service applying {_genkey_0=/api/ventes/**} to Path
+2025-12-22T15:32:18.279-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition vente-service applying filter {} to Authentication
+2025-12-22T15:32:18.279-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition vente-service applying filter {_genkey_0=/api/ventes/(?<segment>.*), _genkey_1=/api/ventes/${segment}} to RewritePath
+2025-12-22T15:32:18.279-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: vente-service
+2025-12-22T15:32:18.280-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition analyse-service applying {_genkey_0=/api/analyses/**} to Path
+2025-12-22T15:32:18.280-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition analyse-service applying filter {} to Authentication
+2025-12-22T15:32:18.280-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition analyse-service applying filter {_genkey_0=/api/analyses/(?<segment>.*), _genkey_1=/api/analyses/${segment}} to RewritePath
+2025-12-22T15:32:18.280-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: analyse-service
+2025-12-22T15:32:18.280-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition chatbot-service applying {_genkey_0=/api/chatbot/**} to Path
+2025-12-22T15:32:18.281-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition chatbot-service applying filter {} to Authentication
+2025-12-22T15:32:18.281-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition chatbot-service applying filter {_genkey_0=/api/chatbot/(?<segment>.*), _genkey_1=/api/chatbot/${segment}} to RewritePath
+2025-12-22T15:32:18.281-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : RouteDefinition matched: chatbot-service
+2025-12-22T15:32:18.284-08:00 DEBUG 10623 --- [api-gateway] [           main] o.s.c.g.filter.GatewayMetricsFilter      : New routes count: 5
+2025-12-22T15:32:20.442-08:00  INFO 10623 --- [api-gateway] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application API-GATEWAY with eureka with status DOWN
+2025-12-22T15:32:20.442-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1766446340442, current=DOWN, previous=UP]
+2025-12-22T15:32:20.442-08:00  INFO 10623 --- [api-gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/172.20.10.3:api-gateway:8080: registering service...
+2025-12-22T15:32:20.443-08:00  WARN 10623 --- [api-gateway] [           main] onfigReactiveWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-12-22T15:32:20.451-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-12-22T15:32:20.451-08:00  INFO 10623 --- [api-gateway] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/172.20.10.3:api-gateway:8080 - registration status: 204
+2025-12-22T15:32:23.452-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-12-22T15:32:23.460-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/172.20.10.3:api-gateway:8080 - deregister  status: 200
+2025-12-22T15:32:23.461-08:00  INFO 10623 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-12-22T15:32:23.485-08:00  INFO 10623 --- [api-gateway] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-22T15:32:23.497-08:00 ERROR 10623 --- [api-gateway] [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.545 s
+[INFO] Finished at: 2025-12-22T15:32:23-08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.4.1:run (default-cli) on project api-gateway: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

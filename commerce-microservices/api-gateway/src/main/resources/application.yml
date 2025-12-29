@@ -1,0 +1,92 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      globalcors:
+        corsConfigurations:
+          '[/**]':
+            allowedOrigins:
+              - "http://localhost:4200"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowedHeaders:
+              - "*"
+            allowCredentials: true
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      routes:
+        # Auth Service (public)
+        - id: auth-service
+          uri: lb://AUTH-SERVICE
+          predicates:
+            - Path=/auth/**
+          filters:
+            - RewritePath=/auth/(?<segment>.*), /auth/${segment}
+
+        # Produit Service (secured)
+        - id: produit-service
+          uri: lb://PRODUIT-SERVICE
+          predicates:
+            - Path=/api/produits/**
+          filters:
+            - Authentication
+            - RewritePath=/api/produits/(?<segment>.*), /api/produits/${segment}
+        
+        # Vente Service (secured)
+        - id: vente-service
+          uri: lb://VENTE-SERVICE
+          predicates:
+            - Path=/api/ventes/**
+          filters:
+            - Authentication
+            - RewritePath=/api/ventes/(?<segment>.*), /api/ventes/${segment}
+        
+        # Analyse Service (secured)
+        - id: analyse-service
+          uri: lb://ANALYSE-SERVICE
+          predicates:
+            - Path=/api/analyses/**
+          filters:
+            - Authentication
+            - RewritePath=/api/analyses/(?<segment>.*), /api/analyses/${segment}
+        
+        # Chatbot Service (secured)
+        - id: chatbot-service
+          uri: lb://CHATBOT-SERVICE
+          predicates:
+            - Path=/api/chatbot/**
+          filters:
+            - Authentication
+            - RewritePath=/api/chatbot/(?<segment>.*), /api/chatbot/${segment}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    fetch-registry: true
+    register-with-eureka: true
+  instance:
+    prefer-ip-address: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    gateway:
+      enabled: true
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG

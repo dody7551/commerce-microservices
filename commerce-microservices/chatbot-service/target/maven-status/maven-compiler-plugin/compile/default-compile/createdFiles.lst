@@ -1,0 +1,12 @@
+com/commerce/chatbot/dto/ChatMessage.class
+com/commerce/chatbot/service/ChatbotService.class
+com/commerce/chatbot/dto/DashboardDTO.class
+com/commerce/chatbot/client/ProduitClient.class
+com/commerce/chatbot/dto/ProduitDTO.class
+com/commerce/chatbot/controller/ChatbotController.class
+com/commerce/chatbot/dto/VenteDTO.class
+com/commerce/chatbot/ChatbotServiceApplication.class
+com/commerce/chatbot/dto/TopProduitDTO.class
+com/commerce/chatbot/dto/ChatResponse.class
+com/commerce/chatbot/client/AnalyseClient.class
+com/commerce/chatbot/client/VenteClient.class

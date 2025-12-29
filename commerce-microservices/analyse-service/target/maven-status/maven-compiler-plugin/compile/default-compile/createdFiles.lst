@@ -1,0 +1,7 @@
+com/commerce/analyse/controller/AnalyseController.class
+com/commerce/analyse/dto/DashboardDTO.class
+com/commerce/analyse/service/AnalyseService.class
+com/commerce/analyse/client/ProduitClient.class
+com/commerce/analyse/AnalyseServiceApplication.class
+com/commerce/analyse/dto/TopProduitDTO.class
+com/commerce/analyse/client/VenteClient.class

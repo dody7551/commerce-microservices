@@ -1,0 +1,7 @@
+/Users/inf/Documents/commerce/commerce-microservices/analyse-service/src/main/java/com/commerce/analyse/AnalyseServiceApplication.java
+/Users/inf/Documents/commerce/commerce-microservices/analyse-service/src/main/java/com/commerce/analyse/client/ProduitClient.java
+/Users/inf/Documents/commerce/commerce-microservices/analyse-service/src/main/java/com/commerce/analyse/client/VenteClient.java
+/Users/inf/Documents/commerce/commerce-microservices/analyse-service/src/main/java/com/commerce/analyse/controller/AnalyseController.java
+/Users/inf/Documents/commerce/commerce-microservices/analyse-service/src/main/java/com/commerce/analyse/dto/DashboardDTO.java
+/Users/inf/Documents/commerce/commerce-microservices/analyse-service/src/main/java/com/commerce/analyse/dto/TopProduitDTO.java
+/Users/inf/Documents/commerce/commerce-microservices/analyse-service/src/main/java/com/commerce/analyse/service/AnalyseService.java

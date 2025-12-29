@@ -1,0 +1,5 @@
+com/commerce/gateway/filter/RouteValidator.class
+com/commerce/gateway/ApiGatewayApplication.class
+com/commerce/gateway/filter/AuthenticationGatewayFilterFactory$Config.class
+com/commerce/gateway/filter/AuthenticationGatewayFilterFactory.class
+com/commerce/gateway/util/JwtUtil.class

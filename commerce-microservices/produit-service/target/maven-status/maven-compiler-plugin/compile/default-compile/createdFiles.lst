@@ -1,0 +1,5 @@
+com/commerce/produit/ProduitServiceApplication.class
+com/commerce/produit/controller/ProduitController.class
+com/commerce/produit/service/ProduitService.class
+com/commerce/produit/model/Produit.class
+com/commerce/produit/repository/ProduitRepository.class

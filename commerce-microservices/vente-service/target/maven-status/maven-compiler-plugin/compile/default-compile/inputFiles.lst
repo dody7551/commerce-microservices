@@ -1,0 +1,6 @@
+/Users/inf/Documents/commerce/commerce-microservices/vente-service/src/main/java/com/commerce/vente/VenteServiceApplication.java
+/Users/inf/Documents/commerce/commerce-microservices/vente-service/src/main/java/com/commerce/vente/client/ProduitClient.java
+/Users/inf/Documents/commerce/commerce-microservices/vente-service/src/main/java/com/commerce/vente/controller/VenteController.java
+/Users/inf/Documents/commerce/commerce-microservices/vente-service/src/main/java/com/commerce/vente/model/Vente.java
+/Users/inf/Documents/commerce/commerce-microservices/vente-service/src/main/java/com/commerce/vente/repository/VenteRepository.java
+/Users/inf/Documents/commerce/commerce-microservices/vente-service/src/main/java/com/commerce/vente/service/VenteService.java
